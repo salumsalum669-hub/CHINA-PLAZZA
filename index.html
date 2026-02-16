@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CHINA PLAZZA - Phone Repair & Accessories</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#f4f6f9;
+}
+
+header{
+    background:#0d47a1;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#1565c0;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+.hero{
+    background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:40px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:yellow;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+    text-decoration:none;
+    color:black;
+}
+
+.btn:hover{
+    background:orange;
+    color:white;
+}
+
+.section{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3{
+    color:#0d47a1;
+}
+
+.contact{
+    background:#1565c0;
+    color:white;
+    padding:50px 20px;
+}
+
+form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+input,textarea,select{
+    padding:10px;
+    margin:10px 0;
+    border:none;
+    border-radius:5px;
+}
+
+iframe{
+    width:100%;
+    height:300px;
+    border:0;
+}
+
+footer{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+    .contact-section {
+  background: #0f172a;
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+}
+
+.contact-container {
+  max-width: 500px;
+  margin: auto;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+.contact-container h2 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.contact-container input,
+.contact-container textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.contact-container button {
+  width: 100%;
+  padding: 12px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  color: black;
+  position: relative;
+}
+
+.contact-container button:hover {
+  background: #0ea5e9;
+}
+
+.loader {
+  display: none;
+  border: 3px solid #fff;
+  border-top: 3px solid black;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  animation: spin 1s linear infinite;
+  position: absolute;
+  right: 15px;
+  top: 12px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.success-message {
+  display: none;
+  margin-top: 15px;
+  background: green;
+  padding: 10px;
+  border-radius: 8px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>CHINA PLAZZA</h1>
+<p>Phone Repairing & Accessories</p>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="#services">Services</a>
+<a href="Accessories.html">Accessories</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+<h1>Tunatengeneza Simu za Aina Zote</h1>
+<p>Haraka • Uhakika • Bei Nafuu</p>
+<a href="https://wa.me/25565475106?text=Habari%20CHINA%20PLAZZA" class="btn" target="_blank">
+Chat WhatsApp
+</a>
+</section>
+
+<section class="section" id="services">
+<h2>Huduma Zetu</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Screen Replacement</h3>
+<p>Kubadilisha vioo vilivyopasuka kwa haraka.</p>
+<a href="screen.html" class="btn">view product</a>
+</div>
+
+<div class="card">
+<h3>Software update</h3>
+<p>kuupdate.</p>
+<a href="software.html"class="btn">view product</a>
+</div>
+
+<div class="card">
+<h3>Battery Replacement</h3>
+<p>Kubadilisha betri za simu.</p>
+<a href="battery.html"class="btn">View Products</a>
+</div>
+
+<div class="card">
+<h3>Accessories</h3>
+<p>Charger, Earphones, Covers, Power Bank n.k.</p>
+<a href="saruro.html" class="btn">View Products</a>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h2>Location Yetu</h2>
+<p>Kigoma - Ujiji, Rusimbi karibu na soko la Buzebazeba</p>
+
+<iframe 
+src="https://www.google.com/maps?q=Kigoma%20Ujiji%20Rusimbi&output=embed">
+</iframe>
+</section>
+
+<section class="contact" id="contact">
+<h2>Wasiliana Nasi / Booking</h2>
+<p>📞 0765475106</p>
+<p>🕒 8:00 Asubuhi - 8:00 Usiku</p>
+
+<form action="https://formsubmit.co/chinaplazza@gmail.com" method="POST">
+<section class="contact-section">
+  <div class="contact-container">
+    <h2>Wasiliana na CHINA PLAZZA</h2>
+    <p>Tutengeneze Simu • Badili Battery • Nunua Accessories</p>
+
+    <form id="contactForm" action="https://formspree.io/f/abcdxyz" method="POST">
+      
+      <input type="text" name="name" id="name" placeholder="Jina lako" required>
+      
+      <input type="text" name="phone" id="phone" placeholder="Namba yako" required>
+      
+      <input type="email" name="email" id="email" placeholder="Email yako" required>
+      
+      <textarea name="message" id="message" placeholder="Huduma unayotaka" required></textarea>
+      
+      <button type="submit" id="submitBtn">
+        <span id="btnText">Tuma Taarifa</span>
+        <span id="loader" class="loader"></span>
+      </button>
+    </form>
+
+    <div id="successMessage" class="success-message">
+      ✅ Ujumbe umetumwa kikamilifu!
+    </div>
+  </div>
+</section>
+</form>
+</section>
+
+<footer>
+<p>© 2026 CHINA PLAZZA | All Rights Reserved By saruro</p>
+</footer>
+
+<a href="https://wa.me/255765475106?text=Habari%20CHINA%20PLAZZA" 
+class="whatsapp" target="_blank">
+WhatsApp
+</a>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+  event.preventDefault();
+
+  var btn = document.getElementById("submitBtn");
+  var loader = document.getElementById("loader");
+  var btnText = document.getElementById("btnText");
+  var successMessage = document.getElementById("successMessage");
+
+  loader.style.display = "inline-block";
+  btnText.innerHTML = "Inatuma...";
+
+  var formData = new FormData(this);
+
+  fetch(this.action, {
+    method: "POST",
+    body: formData,
+    headers: {
+      'Accept': 'application/json'
+    }
+  }).then(response => {
+
+    loader.style.display = "none";
+    btnText.innerHTML = "Tuma Taarifa";
+    successMessage.style.display = "block";
+
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var email = document.getElementById("email").value;
+    var message = document.getElementById("message").value;
+
+    var whatsappURL = "https://wa.me/255748476199?text="
+      + "Jina: " + name + "%0a"
+      + "Simu: " + phone + "%0a"
+      + "Email: " + email + "%0a"
+      + "Huduma: " + message;
+
+    window.open(whatsappURL, "_blank");
+
+    document.getElementById("contactForm").reset();
+
+  }).catch(error => {
+    alert("Kuna tatizo limetokea. Jaribu tena.");
+  });
+
+});
+</script>
+</body>
+</html>

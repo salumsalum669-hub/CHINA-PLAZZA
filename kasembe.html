@@ -1,0 +1,35 @@
+<section class="contact">
+  <h2>Wasiliana Nasi</h2>
+
+  <form id="contactForm" action="https://formspree.io/f/abcdxyz" method="POST">
+    
+    <input type="text" name="name" id="name" placeholder="Jina lako" required>
+    
+    <input type="text" name="phone" id="phone" placeholder="Namba yako" required>
+    
+    <input type="email" name="email" id="email" placeholder="Email yako" required>
+    
+    <textarea name="message" id="message" placeholder="Huduma unayotaka" required></textarea>
+    
+    <button type="submit">Tuma Taarifa</button>
+  </form>
+</section>
+
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+  var name = document.getElementById("name").value;
+  var phone = document.getElementById("phone").value;
+  var email = document.getElementById("email").value;
+  var message = document.getElementById("message").value;
+
+  var whatsappURL = "https://wa.me/255748476199?text="
+    + "Jina: " + name + "%0a"
+    + "Simu: " + phone + "%0a"
+    + "Email: " + email + "%0a"
+    + "Huduma: " + message;
+
+  window.open(whatsappURL, "_blank");
+
+});
+</script>
